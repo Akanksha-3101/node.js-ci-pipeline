@@ -85,7 +85,7 @@ jobs:
       - name: Tag Docker Image
         run: |
           docker tag myapp:${{ github.sha }} \
-          674199615213.dkr.ecr.eu-north-1.amazonaws.com/node-app:${{ github.sha }}
+          262987378245.dkr.ecr.ap-south-1.amazonaws.com/node-cicd-pipeline:${{ github.sha }}
 
       # Step 11: Push Docker Image to ECR
       - name: Push Docker Image
