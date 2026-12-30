@@ -91,4 +91,4 @@ jobs:
       - name: Push Docker Image
         run: |
           docker push \
-          262987378245.dkr.ecr.ap-south-1.amazonaws.com/node-cicd-pipeline
+          262987378245.dkr.ecr.ap-south-1.amazonaws.com/node-cicd-pipeline:${{ github.sha }}
