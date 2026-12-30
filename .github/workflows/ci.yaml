@@ -21,7 +21,7 @@ jobs:
         run: npm ci
 
       - name: run tests
-        run: npm tests
+        run: npm test
 
       - name: build docker image
         run: |
